@@ -1,0 +1,6 @@
+dist/
+xcuserdata/
+.DS_Store
+.build/
+*.xcuserstate
+*.zip
